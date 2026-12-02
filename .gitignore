@@ -1,0 +1,15 @@
+# Unreal Engine Temporary Folders
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vscode/
+.ignore/
+.cursor/
+
+# Building/Compiling Outputs
+*.log
+*.obj
+*.exe
+compile_commands.json
